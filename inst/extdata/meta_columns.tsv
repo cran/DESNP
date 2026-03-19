@@ -1,0 +1,6 @@
+column	condition	group
+SNPindex_control_5dai	control	5dai
+SNPindex_trt_5dai	trt	5dai
+SNPindex_control_200dai	control	200dai
+SNPindex_trt_200dai	trt	200dai
+

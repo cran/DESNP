@@ -1,0 +1,5 @@
+sample              condition    timepoint
+5dai_control        control      5dai
+5dai_trt            trt          5dai
+200dai_control      control      200dai
+200dai_trt          trt          200dai

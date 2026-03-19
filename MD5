@@ -1,0 +1,16 @@
+2dabf11fb8badc0c8392e069c9508ea6 *DESCRIPTION
+50a9c08b083713651ec3f0bd57ff0a13 *NAMESPACE
+28f5b8c28fbc0eb5b5b3fc561258a1c4 *R/DeltaSNPWindow.R
+3390ae9b5ff7eeec30d0d75528c5a6f0 *R/DeltaSNPindex.R
+f9d8dc742d59afdecd4c42a1f3cb11a8 *R/SNPindex.R
+5fd974a5d20bf4823d450ec0943e61f2 *R/globals.R
+4b990c1f2ce6f0f4dd23998f70a988b4 *R/manhattan_plot.R
+b46f20d10dd210a3c155e9f2f03c340d *inst/extdata/All_SNPs_Index.tsv
+9667eafd7ad2d1096b15459b51644459 *inst/extdata/All_delta_SNPs_Index.tsv
+09c9f44cf61e410a9b7704b360847a4e *inst/extdata/combined_top10_new_smut.vcf
+e37b5510d572689132a5b85d50235970 *inst/extdata/meta_columns.tsv
+69ae640fee3a147d0d9646ed9d996c7a *inst/extdata/metadata.tsv
+66bb57df0f5934eeb92df90899e02705 *man/DeltaSNPWindow.Rd
+94ae1271b36761bb26ea7dbaa49c9400 *man/DeltaSNPindex.Rd
+20a17251abbf78c2ce9d1ae3f75cf9e6 *man/SNPindex.Rd
+abba1fc9cc51555ea3f2623c908b4a90 *man/manhattan_plot.Rd
